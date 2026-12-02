@@ -34,3 +34,22 @@ int main()
 
     return 0;
 }
+
+
+/*vector<bool> alpha(26, false);
+
+      for (int i = 0; i < s.size(); i++) {
+        if (s[i] >= 'a' && s[i] <= 'z') {
+          alpha[s[i] - 'a'] = true;
+        } else if (s[i] >= 'A' && s[i] <= 'Z') {
+          alpha[s[i] - 'A'] = true;
+        }
+      }
+
+      for (int i = 0; i < 26; i++) {
+        if (!alpha[i]) {
+          return false;
+        }
+      }
+
+      return true;*/
